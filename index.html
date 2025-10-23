@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Logo Layanan Digital Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>SMAN 1 CIJERUK</h1>
+    </header>
+    <div class="running-text-container">
+        <p class="running-text">🚀 SALAM CERDAS SIAP SUKSES 🚀</p>
+    </div>
+
+    <section id="home-page" class="page active">
+        <h2>QUIS</h2>
+        <div class="form-container">
+            <label for="student-name">Nama Lengkap :</label>
+            <input type="text" id="student-name" placeholder="" required>
+            <button id="start-quiz-btn" disabled>Mulai Kuis</button>
+        </div>
+    </section>
+
+    <section id="quiz1-page" class="page">
+        <h2>Kuis 1: Logo ke Nama Layanan</h2>
+        <p class="instruction">Cocokkan **Logo** (kiri) dengan **Nama Layanan**-nya (kanan) dengan cara klik pada item di masing-masing kolom.</p>
+        <div class="matching-container" id="matching1">
+            
+            <div class="column icons-column">
+                <div class="match-item" id="icon-gopay"><img src="gopay.png" alt="Ikon Gopay" class="quiz-icon"></div>
+                <div class="match-item" id="icon-brimo"><img src="brimo.png" alt="Ikon BRImo" class="quiz-icon"></div>
+                <div class="match-item" id="icon-bjb"><img src="bjb.png" alt="Ikon BJB" class="quiz-icon"></div>
+                <div class="match-item" id="icon-bukalapak"><img src="bukalapak.png" alt="Ikon Bukalapak" class="quiz-icon"></div>
+                <div class="match-item" id="icon-bcamobile"><img src="bcamobile.png" alt="Ikon BCA Mobile" class="quiz-icon"></div>
+                <div class="match-item" id="icon-blibli"><img src="blibli.png" alt="Ikon Blibli" class="quiz-icon"></div>
+                <div class="match-item" id="icon-lazada"><img src="lazada.png" alt="Ikon Lazada" class="quiz-icon"></div>
+                <div class="match-item" id="icon-alibaba"><img src="alibaba.png" alt="Ikon Alibaba" class="quiz-icon"></div>
+                <div class="match-item" id="icon-dana"><img src="dana.png" alt="Ikon Dana" class="quiz-icon"></div>
+                <div class="match-item" id="icon-amazon"><img src="amazon.png" alt="Ikon Amazon" class="quiz-icon"></div>
+                <div class="match-item" id="icon-shoopeepay"><img src="shoopeepay.png" alt="Ikon ShopeePay" class="quiz-icon"></div>
+                <div class="match-item" id="icon-ovo"><img src="ovo.png" alt="Ikon OVO" class="quiz-icon"></div>
+                <div class="match-item" id="icon-tiktokshop"><img src="tiktokshop.png" alt="Ikon TikTok Shop" class="quiz-icon"></div>
+                <div class="match-item" id="icon-traveloka"><img src="traveloka.png" alt="Ikon Traveloka" class="quiz-icon"></div>
+                <div class="match-item" id="icon-qris"><img src="qris.png" alt="Ikon QRIS" class="quiz-icon"></div>
+                <div class="match-item" id="icon-tokopedia"><img src="tokopedia.png" alt="Ikon Tokopedia" class="quiz-icon"></div>
+                <div class="match-item" id="icon-mastercard"><img src="mastercard.png" alt="Ikon Mastercard" class="quiz-icon"></div>
+                <div class="match-item" id="icon-linkaja"><img src="linkaja.png" alt="Ikon LinkAja" class="quiz-icon"></div>
+                <div class="match-item" id="icon-olx"><img src="olx.png" alt="Ikon OLX" class="quiz-icon"></div>
+                <div class="match-item" id="icon-shoopee"><img src="shoopee.png" alt="Ikon Shopee" class="quiz-icon"></div>
+            </div>
+
+            <div class="column names-column">
+                <div class="match-item" id="name-tiktokshop">TikTok Shop</div>
+                <div class="match-item" id="name-bcamobile">BCA Mobile</div>
+                <div class="match-item" id="name-linkaja">LinkAja!</div>
+                <div class="match-item" id="name-ovo">OVO</div>
+                <div class="match-item" id="name-amazon">Amazon</div>
+                <div class="match-item" id="name-bukalapak">Bukalapak</div>
+                <div class="match-item" id="name-bjb">Bank BJB</div>
+                <div class="match-item" id="name-gopay">Gopay</div>
+                <div class="match-item" id="name-traveloka">Traveloka</div>
+                <div class="match-item" id="name-qris">QRIS</div>
+                <div class="match-item" id="name-alibaba">Alibaba</div>
+                <div class="match-item" id="name-blibli">Blibli</div>
+                <div class="match-item" id="name-tokopedia">Tokopedia</div>
+                <div class="match-item" id="name-shoopeepay">ShopeePay</div>
+                <div class="match-item" id="name-mastercard">Mastercard</div>
+                <div class="match-item" id="name-dana">DANA</div>
+                <div class="match-item" id="name-brimo">BRImo</div>
+                <div class="match-item" id="name-lazada">Lazada</div>
+                <div class="match-item" id="name-shoopee">Shopee</div>
+                <div class="match-item" id="name-olx">OLX</div>
+            </div>
+        </div>
+        <button id="check-quiz1-btn" disabled>Cek Jawaban</button>
+        <button id="next-quiz2-btn" class="hidden">Lanjut ke Kuis 2</button>
+    </section>
+
+    <section id="quiz2-page" class="page">
+        <h2>Kuis 2: Nama Layanan ke Penjelasan</h2>
+        <p class="instruction">Cocokkan **Nama Layanan** (kiri) dengan **Penjelasan/Deskripsi**-nya (kanan).</p>
+        <div class="matching-container" id="matching2">
+            
+            <div class="column names-column">
+                <div class="match-item" id="name-tokopedia">Tokopedia</div>
+                <div class="match-item" id="name-gopay">GoPay</div>
+                <div class="match-item" id="name-bcamobile">BCA Mobile</div>
+                <div class="match-item" id="name-traveloka">Traveloka</div>
+                <div class="match-item" id="name-bjb">Bank BJB</div>
+                <div class="match-item" id="name-shoopee">Shopee</div>
+                <div class="match-item" id="name-linkaja">LinkAja</div>
+                <div class="match-item" id="name-lazada">Lazada</div>
+                <div class="match-item" id="name-qris">QRIS</div>
+                <div class="match-item" id="name-brimo">BRImo</div>
+                <div class="match-item" id="name-mastercard">MasterCard</div>
+                <div class="match-item" id="name-dana">DANA</div>
+                <div class="match-item" id="name-bukalapak">Bukalapak</div>
+                <div class="match-item" id="name-olx">OLX</div>
+                <div class="match-item" id="name-alibaba">Alibaba</div>
+                <div class="match-item" id="name-blibli">Blibli</div>
+                <div class="match-item" id="name-shoopeepay">ShopeePay</div>
+                <div class="match-item" id="name-amazon">Amazon</div>
+                <div class="match-item" id="name-tiktokshop">TikTok Shop</div>
+                <div class="match-item" id="name-ovo">OVO</div>
+            </div>
+
+            <div class="column functions-column">
+                <div class="match-item" id="desc-dana">Dompet digital (e-wallet) Indonesia yang digunakan untuk transaksi online dan offline tanpa uang tunai.</div>
+                <div class="match-item" id="desc-olx">Platform online untuk jual beli barang bekas dan baru antara individu secara langsung (C2C).</div>
+                <div class="match-item" id="desc-amazon">Perusahaan e-commerce dan teknologi global asal Amerika Serikat yang menjual berbagai produk dan layanan, termasuk cloud computing (AWS).</div>
+                <div class="match-item" id="desc-tiktokshop">Fitur e-commerce di aplikasi TikTok yang memungkinkan pengguna membeli produk langsung dari konten video.</div>
+                <div class="match-item" id="desc-qris">Singkatan dari Quick Response Code Indonesian Standard, sistem kode QR nasional untuk pembayaran digital yang terintegrasi.</div>
+                <div class="match-item" id="desc-traveloka">Platform digital Indonesia yang menyediakan layanan pemesanan tiket pesawat, hotel, transportasi, dan hiburan.</div>
+                <div class="match-item" id="desc-bukalapak">Platform e-commerce Indonesia yang menghubungkan penjual dan pembeli secara online.</div>
+                <div class="match-item" id="desc-lazada">Platform e-commerce Asia Tenggara yang dimiliki oleh Alibaba Group, menyediakan berbagai produk dan promo online.</div>
+                <div class="match-item" id="desc-bcamobile">Aplikasi mobile banking milik Bank Central Asia (BCA) untuk melakukan transaksi keuangan secara digital.</div>
+                <div class="match-item" id="desc-blibli">Platform e-commerce asal Indonesia yang menjual berbagai produk dari kebutuhan rumah tangga hingga elektronik.</div>
+                <div class="match-item" id="desc-shoopeepay">Layanan dompet digital milik Shopee untuk pembayaran transaksi di platform maupun merchant offline.</div>
+                <div class="match-item" id="desc-mastercard">Perusahaan global penyedia layanan pembayaran elektronik, terutama kartu kredit dan debit.</div>
+                <div class="match-item" id="desc-ovo">Aplikasi dompet digital Indonesia untuk transaksi pembayaran, transfer uang, dan pengumpulan poin loyalti.</div>
+                <div class="match-item" id="desc-linkaja">Layanan keuangan digital nasional Indonesia yang menggabungkan beberapa layanan e-money BUMN.</div>
+                <div class="match-item" id="desc-shoopee">Platform e-commerce populer di Asia Tenggara yang menyediakan berbagai produk dengan fitur belanja interaktif.</div>
+                <div class="match-item" id="desc-tokopedia">Platform e-commerce Indonesia yang mempertemukan penjual dan pembeli secara online dengan berbagai kategori produk.</div>
+                <div class="match-item" id="desc-brimo">Aplikasi mobile banking milik Bank Rakyat Indonesia (BRI) yang memudahkan nasabah melakukan transaksi digital.</div>
+                <div class="match-item" id="desc-bjb">Singkatan dari Bank Jabar Banten, bank daerah milik Pemerintah Provinsi Jawa Barat dan Banten yang menyediakan layanan perbankan.</div>
+                <div class="match-item" id="desc-alibaba">Perusahaan e-commerce dan teknologi asal Tiongkok yang menyediakan platform perdagangan online internasional (B2B, B2C, dan C2C).</div>
+                <div class="match-item" id="desc-gopay">Layanan dompet digital yang merupakan bagian dari ekosistem Gojek, digunakan untuk pembayaran online dan offline.</div>
+            </div>
+        </div>
+        <button id="check-quiz2-btn" disabled>Cek Jawaban</button>
+        <button id="show-results-btn" class="hidden">Lihat Hasil</button>
+    </section>
+
+    <section id="result-page" class="page">
+        <h2>Hasil Kuis Anda!</h2>
+        <div class="certificate-container">
+            <div class="certificate-frame">
+                <p>SERTIFIKAT PENGUASAAN LOGO LAYANAN DIGITAL</p>
+                <h1 id="result-name"></h1>
+                <p>Nilai Total:</p>
+                <h3 id="final-score"></h3>
+                <p id="result-message" class="keterangan"></p>
+            </div>
+        </div>
+        <button id="retry-btn" class="hidden">Ulangi Game</button>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 SMAN 1 CIJERUK</p>
+    </footer>
+    
+    <div id="confetti-layer" class="confetti-layer hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

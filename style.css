@@ -1,0 +1,266 @@
+/* Palet Warna Dasar: Biru (Microsoft), Putih, Abu-abu */
+:root {
+    --primary-color: #0078D4; /* Biru Microsoft */
+    --secondary-color: #F3F3F3; /* Abu-abu muda */
+    --text-color: #333;
+    --dark-bg: #2E2E2E;
+    --success-color: #4CAF50;
+    --error-color: #F44336;
+    --warning-color: #FFC000;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    text-align: center;
+}
+
+/* HEADER dan FOOTER Profesional */
+.header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.footer {
+    background-color: var(--dark-bg);
+    color: #AAA;
+    padding: 10px 0;
+    font-size: 0.8em;
+    position: fixed; 
+    bottom: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+/* RUNNING TEXT (Marquee) */
+.running-text-container {
+    background-color: var(--warning-color); 
+    color: var(--dark-bg);
+    overflow: hidden;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.running-text {
+    display: inline-block;
+    padding-left: 100%; 
+    animation: marquee 20s linear infinite;
+    margin: 0;
+    padding: 5px 0;
+    font-weight: bold;
+}
+
+@keyframes marquee {
+    0%   { transform: translate(0, 0); }
+    100% { transform: translate(-100%, 0); }
+}
+
+/* Tampilan Halaman */
+.page {
+    max-width: 900px;
+    margin: 50px auto 100px; 
+    padding: 40px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    display: none; 
+}
+
+.page.active {
+    display: block; 
+}
+
+/* Tombol & Input */
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #005A9E;
+}
+
+button:disabled {
+    background-color: #b0b0b0;
+    cursor: not-allowed;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 80%;
+    max-width: 300px;
+    margin: 10px 0 20px;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* Kontainer Pencocokan (Kuis 1 & 2) */
+.matching-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    min-height: 400px; 
+}
+
+.column {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.match-item {
+    background-color: var(--secondary-color);
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid #DDD; /* Border default tipis */
+    cursor: pointer; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    position: relative; 
+}
+
+/* Gaya Ikon Kuis 1 */
+.quiz-icon {
+    max-width: 35px; 
+    max-height: 35px;
+}
+
+/* --- FEEDBACK PENCCOKAN --- */
+
+/* Jawaban yang sedang dipilih (Efek Garis/Koneksi) */
+.match-item.selected {
+    /* MENIRU GARIS: Garis tepi ganda tebal dan glow */
+    border: 4px solid var(--primary-color); 
+    background-color: #DDEBF7;
+    box-shadow: 0 0 10px rgba(0, 120, 212, 0.5); 
+    transform: scale(1.03);
+}
+
+/* Pasangan yang Benar (Terkunci) */
+.match-item.correct {
+    background-color: #E6FFE6; /* Hijau muda */
+    border: 4px solid var(--success-color); /* Garis tepi tebal hijau */
+    cursor: default;
+    opacity: 1; 
+}
+
+/* Tanda Centang untuk Pasangan Benar */
+.match-item.correct::after {
+    content: '✓';
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--success-color);
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Jawaban Salah (Reset) */
+.match-item.wrong {
+    background-color: #FFECEC; /* Merah muda */
+    border-color: var(--error-color);
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(-5px); }
+    40% { transform: translateX(5px); }
+    60% { transform: translateX(-5px); }
+    80% { transform: translateX(5px); }
+    100% { transform: translateX(0); }
+}
+
+/* SERTIFIKAT */
+.certificate-container {
+    padding: 15px;
+    background: linear-gradient(135deg, #f0e68c, #ffd700); 
+    border: 10px solid #C4A484; 
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 550px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.certificate-frame {
+    background-color: white;
+    padding: 30px;
+    border: 5px solid var(--primary-color);
+    border-radius: 10px;
+}
+
+#result-name {
+    color: var(--primary-color);
+    margin: 10px 0;
+    font-size: 2.2em;
+    text-transform: uppercase;
+}
+
+.keterangan {
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    color: white;
+}
+
+/* Logika Display */
+.hidden {
+    display: none;
+}
+
+/* ANIMASI HUJAN KERTAS BERKELIP */
+.confetti-layer {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.confetti-piece {
+    position: absolute;
+    width: 8px;
+    height: 15px; 
+    opacity: 0;
+    border-radius: 2px;
+    box-shadow: 0 0 5px rgba(255, 255, 0, 0.8); 
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotate(1000deg); 
+        opacity: 0.5;
+    }
+}
